@@ -107,45 +107,15 @@ Input Validation
 Web Application Architecture
 ```
 
-O objetivo é compreender:
-
-> **por que uma vulnerabilidade existe, como ela afeta o sistema e como pode ser evitada durante o desenvolvimento.**
-
-Tenho preferência por construir uma base conceitual antes de depender de ferramentas automatizadas.
-
----
-
 ## Projetos
 
 Este GitHub funciona como um registro da minha evolução prática.
 
 Não quero que meus repositórios sejam apenas exercícios ou demonstrações isoladas de sintaxe. Conforme os projetos aumentam de complexidade, procuro trabalhar também aspectos de engenharia.
 
-### Projetos de sistemas
-
-Projetos construídos a partir de problemas, requisitos e regras de negócio.
-
-```text
-Problema
-   ↓
-Requisitos
-   ↓
-Análise
-   ↓
-Modelagem
-   ↓
-Arquitetura
-   ↓
-Desenvolvimento
-   ↓
-Validação
-   ↓
-Documentação
-```
-
 ### Projetos colaborativos
 
-Também participo de projetos desenvolvidos em equipe para adquirir experiência com o processo de desenvolvimento colaborativo.
+Também participo de projetos desenvolvidos em equipe com o processo de desenvolvimento colaborativo.
 
 Entre os aspectos praticados:
 
@@ -159,51 +129,6 @@ Entre os aspectos praticados:
 * Comunicação técnica
 * Definição de responsabilidades
 
-### Laboratórios e estudos
-
-Projetos menores são utilizados para experimentar conceitos, testar abordagens e fortalecer fundamentos de programação, sistemas e segurança.
-
-A finalidade desses projetos é simples:
-
-**transformar conhecimento teórico em capacidade prática.**
-
----
-
-## Como desenvolvo
-
-Procuro diferenciar duas coisas:
-
-> **fazer algo funcionar**
-
-e
-
-> **construir algo que possa continuar funcionando e evoluindo.**
-
-Em projetos maiores, algumas das perguntas que considero importantes são:
-
-```text
-Qual problema estamos resolvendo?
-
-Quais são os requisitos?
-
-Quais são as regras de negócio?
-
-Quais responsabilidades pertencem ao sistema?
-
-Como os componentes devem se relacionar?
-
-Quais dados precisam ser armazenados?
-
-O que pode falhar?
-
-Como o sistema poderá evoluir?
-```
-
-Não existe uma resposta universal para essas perguntas.
-
-O objetivo é desenvolver o hábito de **questionar as decisões técnicas antes de transformá-las em código**.
-
----
 
 ## Áreas de interesse
 
@@ -220,58 +145,6 @@ O objetivo é desenvolver o hábito de **questionar as decisões técnicas antes
 
 ---
 
-## Atualmente estudando
-
-Meu foco atual está na construção dos fundamentos necessários para trabalhar com sistemas cada vez mais complexos.
-
-```text
-ALGORITMOS E LÓGICA
-│
-├── Resolução de problemas
-├── Raciocínio computacional
-├── Estruturas de dados
-└── Fundamentos de programação
-```
-
-```text
-ENGENHARIA DE SOFTWARE
-│
-├── Requisitos
-├── Modelagem
-├── Arquitetura
-└── Processos de desenvolvimento
-```
-
-```text
-BACKEND
-│
-├── APIs
-├── Bancos de dados
-├── Autenticação
-└── Arquitetura de aplicações
-```
-
-```text
-SEGURANÇA
-│
-├── Fundamentos Web
-├── Controle de acesso
-├── Vulnerabilidades
-└── Desenvolvimento seguro
-```
-
----
-
-## Direção profissional
-
-Estou buscando minha primeira oportunidade profissional na área de **desenvolvimento de software**.
-
-Minha principal direção atualmente está em **backend e desenvolvimento de sistemas**, sem perder o interesse por Engenharia de Software e segurança.
-
-Procuro uma oportunidade na qual possa participar de problemas reais de desenvolvimento, receber feedback técnico, trabalhar em equipe e transformar conhecimento acadêmico em experiência profissional.
-
----
-
 ## Formação
 
 **Análise e Desenvolvimento de Sistemas**
@@ -280,29 +153,9 @@ Atualmente cursando e complementando a formação acadêmica com projetos própr
 
 ---
 
-## Princípios
-
-```text
-Entender antes de implementar.
-
-Preferir soluções simples quando forem suficientes.
-
-Escrever código que outras pessoas consigam entender.
-
-Tratar documentação como parte do desenvolvimento.
-
-Usar projetos para transformar teoria em experiência.
-
-Construir fundamentos antes de depender de ferramentas.
-
-Questionar decisões técnicas antes de transformá-las em código.
-```
-
----
-
 <div align="center">
 
-### Construindo software, um sistema de cada vez.
+### Este sou eu, mais ou menos <3
 
 [LinkedIn](https://www.linkedin.com/in/richard-bento)
 
