@@ -15,11 +15,9 @@ Construindo sistemas. Entendendo problemas. Evoluindo através da prática.
 ---
 
 ## EU:
-
 Sou estudante de **Análise e Desenvolvimento de Sistemas**, construindo minha formação em desenvolvimento de software através de estudos, projetos individuais e desenvolvimento colaborativo.
 
 ## Conhecimentos técnicos:
-
 Linguagens: Python, C, SQL.
 Backend: Flask, APIs, integração de serviços, autenticação e regras de negócio.
 Banco de dados: PostgreSQL, SQLite, modelagem relacional e consultas SQL.
