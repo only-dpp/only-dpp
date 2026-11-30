@@ -19,51 +19,11 @@ Construindo sistemas. Entendendo problemas. Evoluindo através da prática.
 Sou estudante de **Análise e Desenvolvimento de Sistemas**, construindo minha formação em desenvolvimento de software através de estudos, projetos individuais e desenvolvimento colaborativo.
 
 Meu foco está principalmente em **backend, Python, Engenharia de Software e segurança de aplicações**.
-
-Para mim, desenvolvimento não começa no código.
-
-Antes de implementar, procuro entender:
-
-```text
-Problema
-   ↓
-Requisitos
-   ↓
-Domínio
-   ↓
-Modelagem
-   ↓
-Arquitetura
-   ↓
-Implementação
-   ↓
-Testes
-   ↓
-Evolução
-```
-
-Meu objetivo é desenvolver a capacidade de transformar problemas e necessidades em sistemas **compreensíveis, estruturados e sustentáveis**.
-
 ---
 
 ## Engenharia de Software
 
 Tenho direcionado parte significativa dos meus estudos para compreender o desenvolvimento de software como um processo completo.
-
-Atualmente pratico:
-
-* Levantamento e análise de requisitos
-* Requisitos funcionais e não funcionais
-* Casos de uso
-* UML e modelagem de sistemas
-* Modelagem de dados
-* Regras de negócio
-* Arquitetura e organização de aplicações
-* Documentação técnica
-* Versionamento
-* Desenvolvimento colaborativo
-
-A ideia é aprender a tomar decisões técnicas **antes, durante e depois da implementação**, e não apenas fazer uma funcionalidade funcionar.
 
 ---
 
@@ -89,23 +49,7 @@ Meu objetivo é entender o backend não apenas como uma camada que "recebe requi
 
 ## Segurança de Aplicações
 
-Também estudo **segurança de aplicações web**, buscando compreender primeiro o funcionamento dos sistemas e depois as ferramentas utilizadas para analisá-los.
-
-Atualmente, meus estudos passam por:
-
-```text
-HTTP
-Authentication
-Authorization
-Sessions
-Cookies
-Access Control
-CORS
-CSRF
-XSS
-Input Validation
-Web Application Architecture
-```
+Também estudo **segurança de apli
 
 ## Projetos
 
