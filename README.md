@@ -34,12 +34,6 @@ Ambiente e ferramentas: Git, GitHub, Linux, terminal e redes de computadores.
 ## Projetos
 Projetos individuais e colaborativos envolvendo desenvolvimento de aplicações web, persistência de dados e implementação de funcionalidades backend.
 
----
-
-## Segurança de Aplicações
-
-Também estudo **segurança de apli
-
 ## Formação
 
 Análise e Desenvolvimento de Sistemas — UniCesumar.
