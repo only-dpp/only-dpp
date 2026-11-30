@@ -14,7 +14,7 @@ Construindo sistemas. Entendendo problemas. Evoluindo através da prática.
 
 ---
 
-## EU:
+## Eu: 
 Sou estudante de **Análise e Desenvolvimento de Sistemas**, construindo minha formação em desenvolvimento de software através de estudos, projetos individuais e desenvolvimento colaborativo.
 
 ## Conhecimentos técnicos:
