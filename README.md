@@ -14,36 +14,22 @@ Construindo sistemas. Entendendo problemas. Evoluindo através da prática.
 
 ---
 
-## Sobre mim
+## EU:
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas**, construindo minha formação em desenvolvimento de software através de estudos, projetos individuais e desenvolvimento colaborativo.
 
-Meu foco está principalmente em **backend, Python, Engenharia de Software e segurança de aplicações**.
+## Conhecimentos técnicos:
+
+Linguagens: Python, C, SQL.
+Backend: Flask, APIs, integração de serviços, autenticação e regras de negócio.
+Banco de dados: PostgreSQL, SQLite, modelagem relacional e consultas SQL.
+Engenharia de software: requisitos, modelagem, arquitetura, documentação e testes.
+Ambiente e ferramentas: Git, GitHub, Linux, terminal e redes de computadores.
 ---
 
-## Engenharia de Software
 
-Tenho direcionado parte significativa dos meus estudos para compreender o desenvolvimento de software como um processo completo.
-
----
-
-## Backend
-
-**Python** é atualmente minha principal linguagem de desenvolvimento.
-
-Tenho interesse especialmente na construção da parte responsável por transformar regras de negócio em comportamento de software:
-
-* APIs
-* Regras de negócio
-* Autenticação e autorização
-* Persistência de dados
-* Integrações
-* Validação
-* Tratamento de erros
-* Testes
-* Organização e manutenção de aplicações
-
-Meu objetivo é entender o backend não apenas como uma camada que "recebe requisições", mas como uma parte central da implementação das regras e responsabilidades de um sistema.
+## Projetos
+Projetos individuais e colaborativos envolvendo desenvolvimento de aplicações web, persistência de dados e implementação de funcionalidades backend.
 
 ---
 
@@ -51,51 +37,9 @@ Meu objetivo é entender o backend não apenas como uma camada que "recebe requi
 
 Também estudo **segurança de apli
 
-## Projetos
-
-Este GitHub funciona como um registro da minha evolução prática.
-
-Não quero que meus repositórios sejam apenas exercícios ou demonstrações isoladas de sintaxe. Conforme os projetos aumentam de complexidade, procuro trabalhar também aspectos de engenharia.
-
-### Projetos colaborativos
-
-Também participo de projetos desenvolvidos em equipe com o processo de desenvolvimento colaborativo.
-
-Entre os aspectos praticados:
-
-* Git e controle de versão
-* Organização de repositórios
-* Divisão de tarefas
-* Branches
-* Pull Requests
-* Revisão de código
-* Documentação
-* Comunicação técnica
-* Definição de responsabilidades
-
-
-## Áreas de interesse
-
-| Área            | Foco atual                                                |
-| :-------------- | :-------------------------------------------------------- |
-| **Programação** | Python, algoritmos e resolução de problemas               |
-| **Backend**     | APIs, regras de negócio e arquitetura de aplicações       |
-| **Web**         | HTTP, autenticação, sessões e comportamento de aplicações |
-| **Dados**       | Bancos relacionais, persistência e modelagem              |
-| **Engenharia**  | Requisitos, UML, arquitetura e testes                     |
-| **Segurança**   | Segurança de aplicações web e desenvolvimento seguro      |
-| **Sistemas**    | Linux, redes e fundamentos de infraestrutura              |
-| **Colaboração** | Git, documentação e desenvolvimento em equipe             |
-
----
-
 ## Formação
 
-**Análise e Desenvolvimento de Sistemas**
-
-Atualmente cursando e complementando a formação acadêmica com projetos próprios, desenvolvimento colaborativo e estudos independentes.
-
----
+Análise e Desenvolvimento de Sistemas — UniCesumar.
 
 <div align="center">
 
